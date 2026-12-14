@@ -1,0 +1,12 @@
+>>frame<<
+$[Summary]: Search field to filter tables and lists\\
+$[Version]: {$ExtVersion}\\
+$[Maintainer]: [[https://www.pmwiki.org/petko|Petko]]\\
+$[Cookbook]: [[(Cookbook:)PreviewLinkedPageTitles]]
+>><<
+[[#form]]
+(:input default xAction edit:)
+(:input default xPriority 600:)
+(:input hidden  xAction:)
+(:input hidden  xPriority:)
+[[#formend]]
